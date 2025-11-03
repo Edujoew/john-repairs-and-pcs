@@ -88,7 +88,7 @@ h2 {
 
 .navbar a:hover,
 .navbar a.active-nav {
-  color: var(--primary-color);
+  color: #020638;
   font-weight: 700;
 }
 
@@ -107,7 +107,7 @@ h2 {
 }
 
 .btn-primary:hover {
-  background-color: #0056b3;
+  background-color: #ca1212;
 }
 
 .btn-secondary {
@@ -193,13 +193,14 @@ h2 {
 }
 
 .sample-pcs-section {
-  background-color: #f8f8f8;
-  padding-bottom: 80px;
+  
+  justify-content: space-between;
+  display : flex;
 }
 
 .sample-img {
-  width: 60%;
-  max-width: 600px;
+  width: 70%;
+  max-width: 400px;
   height: auto;
   display: block;
   margin: 0 auto 50px;
@@ -461,6 +462,7 @@ h2 {
 
   .cta-section {
     display: none;
+    color: #020638;
   }
 
   .mobile-nav {
@@ -491,4 +493,28 @@ h2 {
     color: var(--primary-color);
     opacity: 1;
   }
+}
+ul {
+  list-style-type: none;
+}
+.lenovo {
+  
+  justify-content: center;
+}
+.hp {
+  
+  justify-content: center;
+}
+.dell {
+
+  justify-content: center;
+}
+.content-section p{
+  text-align: center;
+  font-weight: bold;
+  font-size: large;
+}
+.content-section h1{
+  text-align: center;
+  color: #020638;
 }
